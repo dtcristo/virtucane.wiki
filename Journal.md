@@ -10,7 +10,7 @@ Week 1, 2/3/12
 
 Week 2, 9/3/12
 --------------
-* Researching computer vision datasets. Looking for one with just numbers. If I can't find one, I will consider makeing my own.
+* Researching computer vision datasets. Looking for one with just numbers. If I can't find one, I will consider making my own.
 
 * Found the paper [Reading Digits in Natural Images with Unsupervised Feature Learning](http://ufldl.stanford.edu/housenumbers/nips2011_housenumbers.pdf). This paper details a dataset of 600,000 digits. The data is from Google Street View House Numbers (SVHN). I plan to use this dataset to test the accuracy and robustness of my software.
 
@@ -20,3 +20,6 @@ Week 2, 9/3/12
 
 Week 3, 16/3/12
 ---------------
+* Discovered some commercial products available that perform complex computer vision tasks with seamless user interaction.
+	* [Word Lens](http://wordlens.com/) - A smartphone translation app that performs real-time text localisation, identification and translation.
+	* [IQ Engines](http://www.iqengines.com/) - A commercial API for adding object recognition to Android and iOS apps.
