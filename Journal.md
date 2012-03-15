@@ -1,0 +1,22 @@
+Journal
+=======
+Here is a journal of progress through the project. It includes a short summary of what has been done each week.
+
+Week 1, 2/3/12
+--------------
+* Completed a [poster](http://dl.dropbox.com/u/132554/trvi_cristofaro_feb2012.pdf) for the initial work done in text recognition. For more info on this project, see [dtcristo/read_text](https://github.com/dtcristo/read_text).
+* Working on report for Summer Research Program.
+* Completing administrative tasks related to FYP.
+
+Week 2, 9/3/12
+--------------
+* Researching computer vision datasets. Looking for one with just numbers. If I can't find one, I will consider makeing my own.
+
+* Found the paper [Reading Digits in Natural Images with Unsupervised Feature Learning](http://ufldl.stanford.edu/housenumbers/nips2011_housenumbers.pdf). This paper details a dataset of 600,000 digits. The data is from Google Street View House Numbers (SVHN). I plan to use this dataset to test the accuracy and robustness of my software.
+
+* Found the paper [End-to-End Scene Text Recognition](http://vision.ucsd.edu/~kai/pubs/wang_iccv2011.pdf), which details a complete system for text recognition in natural scenes.
+
+* Searching for other open source implementations of the stroke width transformation. In addition the the C++ implementation in a [ROS package](http://www.ros.org/wiki/read_text), I found another C++ implementation for a [Nokia N900](https://sites.google.com/site/roboticssaurav/strokewidthnokia).
+
+Week 3, 16/3/12
+---------------
