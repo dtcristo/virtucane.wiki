@@ -11,11 +11,8 @@ Week 1, 2/3/12
 Week 2, 9/3/12
 --------------
 * Researching computer vision datasets. Looking for one with just numbers. If I can't find one, I will consider making my own.
-
 * Found the paper [Reading Digits in Natural Images with Unsupervised Feature Learning](http://ufldl.stanford.edu/housenumbers/nips2011_housenumbers.pdf). This paper details a dataset of 600,000 digits. The data is from Google Street View House Numbers (SVHN). I plan to use this dataset to test the accuracy and robustness of my software.
-
 * Found the paper [End-to-End Scene Text Recognition](http://vision.ucsd.edu/~kai/pubs/wang_iccv2011.pdf), which details a complete system for text recognition in natural scenes.
-
 * Searching for other open source implementations of the stroke width transformation. In addition the the C++ implementation in a [ROS package](http://www.ros.org/wiki/read_text), I found another C++ implementation for a [Nokia N900](https://sites.google.com/site/roboticssaurav/strokewidthnokia).
 
 Week 3, 16/3/12
@@ -23,3 +20,15 @@ Week 3, 16/3/12
 * Discovered some commercial products available that perform complex computer vision tasks with seamless user interaction.
 	* [Word Lens](http://wordlens.com/) - A smartphone translation app that performs real-time text localisation, identification and translation.
 	* [IQ Engines](http://www.iqengines.com/) - A commercial API for adding object recognition to Android and iOS apps.
+* Decided to investigate localising power points in a room. This was one of the problems raised in the first meeting with Vision Australia.
+	
+Week 4, 23/3/12
+---------------
+* Reading about general object recognition for use on power points. The [Viola-Jones](http://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework) method (typically used for faces) is the first method investigated. This algorithm has been implemented in [OpenCV](http://opencv.itseez.com/trunk/modules/objdetect/doc/cascade_classification.html).
+* Compiled [sample code](http://opencv.itseez.com/trunk/doc/tutorials/objdetect/cascade_classifier/cascade_classifier.html) using this method. This program works with a face detection xml file. Once we have trained the system to recognise power points, this code will also work for that.
+* Started taking photos of power points for use in the classifier training.
+
+Week 5, 23/3/12
+---------------
+* Started researching "template matching" for power point detection. This would be faster than Viola-Jones and it would require less training.
+* Meeting with Vision Australia.
