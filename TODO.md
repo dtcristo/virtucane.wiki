@@ -16,7 +16,6 @@ Object recognition
 ------------------
 * Develop a method for identifying empty power points on the wall.
 
-
 Other "low hanging fruit"
 -------------------------
 * Detecting buttons in elevators, train doors, etc.
