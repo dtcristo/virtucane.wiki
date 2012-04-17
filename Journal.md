@@ -33,4 +33,10 @@ Week 5, 30/3/12
 * Started researching "template matching" for power point detection. This would be faster than Viola-Jones and it would require less training.
 * Will still proceed with Viola-Jones and compare the results.
 * Meeting with Vision Australia.
-	* Discussed the procudures of testing prototypes.
+	* Discussed the procedures of testing prototypes.
+
+Week 6, 6/4/12
+--------------
+* Implemented OpenCV's sample for [Template Matching](http://opencv.itseez.com/trunk/doc/tutorials/imgproc/histograms/template_matching/template_matching.html#template-matching).
+* Discovered that this implementation is neither multiscale nor perspective invariant. This is not suitable for detecting power points in scene images. We seek a more comprehensive implementation.
+* Looked into the prospect of using FAST corners to detect the power point port. Generally there are 6 corners detected for each port. If I develop an algorithm to search for this arrangement, this could detect the power point.
