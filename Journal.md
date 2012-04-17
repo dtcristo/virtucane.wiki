@@ -28,7 +28,9 @@ Week 4, 23/3/12
 * Compiled [sample code](http://opencv.itseez.com/trunk/doc/tutorials/objdetect/cascade_classifier/cascade_classifier.html) using this method. This program works with a face detection xml file. Once we have trained the system to recognise power points, this code will also work for that.
 * Started taking photos of power points for use in the classifier training.
 
-Week 5, 23/3/12
+Week 5, 30/3/12
 ---------------
 * Started researching "template matching" for power point detection. This would be faster than Viola-Jones and it would require less training.
+* Will still proceed with Viola-Jones and compare the results.
 * Meeting with Vision Australia.
+	* Discussed the procudures of testing prototypes.
