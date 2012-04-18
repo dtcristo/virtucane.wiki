@@ -1,6 +1,6 @@
 Journal
 =======
-Here is a journal of progress through the project. It includes a short summary of what has been done each week.
+Here is a journal of progress through the project. It includes a short summary of what has been done and discussed in meetings each week.
 
 Week 1, 2/3/12
 --------------
@@ -20,7 +20,7 @@ Week 3, 16/3/12
 * Discovered some commercial products available that perform complex computer vision tasks with seamless user interaction.
 	* [Word Lens](http://wordlens.com/) - A smartphone translation app that performs real-time text localisation, identification and translation.
 	* [IQ Engines](http://www.iqengines.com/) - A commercial API for adding object recognition to Android and iOS apps.
-* Decided to investigate localising power points in a room. This was one of the problems raised in the first meeting with Vision Australia.
+* Decided to investigate **localising power points** in a room. This was one of the problems raised in the first meeting with Vision Australia.
 	
 Week 4, 23/3/12
 ---------------
@@ -30,13 +30,21 @@ Week 4, 23/3/12
 
 Week 5, 30/3/12
 ---------------
-* Started researching "template matching" for power point detection. This would be faster than Viola-Jones and it would require less training.
-* Will still proceed with Viola-Jones and compare the results.
+* Started researching **template matching** for power point detection. This would be faster than Viola-Jones and it would require less training. Will still proceed with Viola-Jones and compare the results.
 * Meeting with Vision Australia.
 	* Discussed the procedures of testing prototypes.
 
 Week 6, 6/4/12
 --------------
-* Implemented OpenCV's sample for [Template Matching](http://opencv.itseez.com/trunk/doc/tutorials/imgproc/histograms/template_matching/template_matching.html#template-matching).
-* Discovered that this implementation is neither multiscale nor perspective invariant. This is not suitable for detecting power points in scene images. We seek a more comprehensive implementation.
+* Implemented OpenCV's sample for [Template Matching](http://opencv.itseez.com/trunk/doc/tutorials/imgproc/histograms/template_matching/template_matching.html#template-matching). Discovered that this implementation is neither multiscale nor perspective invariant. This is not suitable for detecting power points in scene images. We seek a more comprehensive implementation.
 * Looked into the prospect of using FAST corners to detect the power point port. Generally there are 6 corners detected for each port. If I develop an algorithm to search for this arrangement, this could detect the power point.
+
+Week 7, 20/4/12
+---------------
+* Continuing to investigate the template matching approach for power point detection. The following are procedures that I will attempt to try and improve matching:
+	* **Multiscale matching** - Perform a few passes of OpenCV's template algorithm with a different sized template for each. Rescaling of the template can be done using [Image Pyramids](http://opencv.itseez.com/trunk/doc/tutorials/imgproc/pyramids/pyramids.html). Find which scale gives the best match and show that as a matched region. Also investigate how small the plug can be (in pixels) and still achieve accurate matching.
+	* **Blurring the template** - This should allow for some variation of perspective for the input images.
+	* **Gradient matching** - Using the Sobel operator to find gradient values in x and y, we can make a gradient template to compare to a gradient image.
+	* **Multi stage process** - We can first use a less precise matching process to find *candidate regions* that may contain power points. For this process we could find areas of high contrast or detail. The set of candidate regions reduces the search space for the more precise matching process.
+* Will test various matching techniques by using recorded video footage. Therefore I can compare the methods directly (with the same input).
+* Will look into using some sort of visual tag on power points to assist with identification. This may be a bright coloured border around the power point.
