@@ -2,5 +2,5 @@
 
 * [Home](https://github.com/dtcristo/virtucane/wiki)
 * [Code Repository](https://github.com/dtcristo/virtucane)
-* [Journal](https://github.com/dtcristo/virtucane/wiki/Journal)
-* [Requirements Analysis](https://github.com/dtcristo/virtucane/wiki/Requirements-Analysis)
+* [Weekly Journal](https://github.com/dtcristo/virtucane/wiki/Journal)
+* [Requirements Analysis](https://github.com/dtcristo/virtucane/wiki/Requirements)
