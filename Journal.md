@@ -1,5 +1,5 @@
-Journal
-=======
+Weekly Journal
+==============
 Here is a journal of progress through the project. It includes a short summary of what has been done and discussed in meetings each week.
 
 Week 1, 2/3/12
@@ -48,3 +48,6 @@ Week 7, 20/4/12
 	* **Multi stage process** - We can first use a less precise matching process to find *candidate regions* that may contain power points. For this process we could find areas of high contrast or detail. The set of candidate regions reduces the search space for the more precise matching process.
 * Will test various matching techniques by using recorded video footage. Therefore I can compare the methods directly (with the same input).
 * Will look into using some sort of visual tag on power points to assist with identification. This may be a bright coloured border around the power point.
+
+Week 8, 27/4/12
+---------------
