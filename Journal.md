@@ -51,3 +51,6 @@ Week 7, 20/4/12
 
 Week 8, 27/4/12
 ---------------
+* Implemented a multiscale template matching program for power point detection. Works by using 6 different sized templates. Results are good.
+* Attempting to load pre-recorded video into OpenCV instead of using the webcam feed. This is causing problems. I need to investigate the cause of these issues.
+* Developed the [Requirements Analysis](https://github.com/dtcristo/virtucane/wiki/Requirements) for the project.
