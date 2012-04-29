@@ -13,7 +13,13 @@ This page is the primary documentation for the requirements of the project: **As
 <td>v1.0</td>
 <td>27-04-2012</td>
 <td>David Cristofaro</td>
-<td>Initial version.</td>
+<td>Initial version</td>
+</tr>
+<tr>
+<td>v1.1</td>
+<td>29-04-2012</td>
+<td>David Cristofaro</td>
+<td>Add Optional Requirements</td>
 </tr>
 </table>
 Refer to the [Wiki History](https://github.com/dtcristo/virtucane/wiki/_history "Wiki history") for more details.
@@ -30,29 +36,33 @@ There are four different types of requirements considered for this project:
 
 ## 3.1 Assumptions
 
-**AS.01:** "Assistive" implies that the finished product can assist or help with common visual activities.  
+**AS.01:** "Assistive" implies that the finished product can assist or help with common visual tasks.  
 **AS.02:** "Technology" refers to software, hardware or a combination of the two.  
 **AS.03:** "Visually impaired" refers to someone who is blind or suffers from a visual impairment.  
-**AS.04:** "Visual activities" refers to common vision tasks that someone may encounter everyday. This may include reading text or numbers in the environment, or detecting power points or exit signs in a room.  
-**AS.05:** "Laptop" refers to an Apple MacBook Pro running OSX Lion.  
+**AS.04:** "Visual tasks" refers to common vision activities that someone may encounter everyday. These may include reading text or numbers in the environment, or detecting power points or exit signs in a room.  
+**AS.05:** "Laptop" refers to an Apple MacBook Pro running OS X Lion.  
 **AS.06:** "Smartphone" refers to the HTC Desire running Android 2.3.  
 
 ## 3.2 Requirements
 
-**R.01:** The project outcome will include implementations of one or more "visual activities".  
-**R.02:** The implementations will developed and tested running on a laptop.  
-**R.03:** If sufficiently robust, the implementations will be ported to run on a smartphone.  
-**R.04:** The smartphone implementation will include a user interface to convey information to the visually impaired user.  
+**R.01:** The project outcome will include computer vision implementations solving one or more **visual tasks**.  
+**R.02:** The implementations will be developed and tested running on a **laptop**.  
+**R.03:** If sufficiently robust, the implementations will be ported to run on a **smartphone**.  
+**R.04:** The smartphone implementations will include a **user interface** to convey information to the visually impaired user.  
 
 ## 3.3 Optional Requirements
 
-**OR.01:**  
-**OR.02:**  
+**OR.01:** Visual tasks to be solved may include environmental **text recognition**, to assist reading signage.  
+**OR.02:** Visual tasks to be solved may include robust **number recognition**, to assist reading room numbers or floor numbers in an elevator.  
+**OR.03:** Visual tasks to be solved may include detection of **power point sockets** in a room.  
+**OR.04:** Visual tasks to be solved may include detection of **exit signs** in a room.  
+**OR.05:** The smartphone user interface may include **text to speech** technology to communicate information.  
+**OR.06:** The smartphone user interface may include **haptic feedback** in the form of vibrations.  
+**OR.07:** The smartphone user interface may include **binaural audio** feedback. This would mean audio would be directional.  
 
 ## 3.4 Exclusions
 
 **EX.01:**  
-**EX.02:**  
 
 <!--
 # 4.0 Use Case Scenarios
