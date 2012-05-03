@@ -54,3 +54,9 @@ Week 8, 27/4/12
 * Implemented a multiscale template matching program for power point detection. Works by using 6 different sized templates. Results are good.
 * Attempting to load pre-recorded video into OpenCV instead of using the webcam feed. This is causing problems. I need to investigate the cause of these issues.
 * Developed the [Requirements Analysis](https://github.com/dtcristo/virtucane/wiki/Requirements) for the project.
+
+Week 9, 4/5/12
+--------------
+* I will profile the performance of my template matching code to find any bottlenecks. I can then optimise these to increase the frame rate during matching. We predict that the frame rate will be approximately three times slower when running on an ARM chip compared to a modern laptop. Other ways to speed up code include turning on all optimisations by running in release mode.
+* I need to investigate various computer vision metrics for measuring performance of both my text detection and power point detection. This will enable me to perform parameter sweeps (tweaking different variables) to produce numerical results and graphs. The graphs may be similar to a precision-recall curve. This analysis will also involve drawing use-case diagrams, to discover the range of situations in which detection is needed. Such as distance from wall, angle, etc.
+* I will start to think about a hardware implementation, using a Gumstix and small vibration motors. I will draft plans for a possible hardware device, create sketches or 3D mockups and write up a list of parts I would need.
