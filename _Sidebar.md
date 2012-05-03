@@ -1,4 +1,4 @@
-# Wiki Pages
+# Wiki
 
 * [Home](https://github.com/dtcristo/virtucane/wiki)
 * [Code Repository](https://github.com/dtcristo/virtucane)
