@@ -1,4 +1,5 @@
 # Requirements Analysis
+
 This page is the primary documentation for the requirements of the project: **Assistive technology for the visually impaired**. If the requirements change, so will this document.
 
 # 1. Document Control
@@ -28,7 +29,7 @@ This page is the primary documentation for the requirements of the project: **As
 <td>Add assumption about mobile device</td>
 </tr>
 </table>
-Refer to the [Wiki History](https://github.com/dtcristo/virtucane/wiki/_history "Wiki history") for more details.
+Refer to the [Page History](https://github.com/dtcristo/virtucane/wiki/Requirements/_history) for more details.
 
 # 2. Types of Requirements
 There are three different types of requirements considered for this project:
@@ -40,7 +41,6 @@ There are three different types of requirements considered for this project:
 # 3. Project Requirements
 
 ## 3.1 Assumptions
-
 * **AS.01:** "Assistive" implies that the finished product can assist or help with common visual tasks.  
 * **AS.02:** "Technology" refers to software, hardware or a combination of the two.  
 * **AS.03:** "Visually impaired" refers to someone who is blind or suffers from a visual impairment.  
@@ -50,14 +50,12 @@ There are three different types of requirements considered for this project:
 * **AS.07:** "Smartphone" refers to the HTC Desire running Android 2.3.  
 
 ## 3.2 Requirements
-
 * **R.01:** The project outcome will include computer vision implementations solving one or more **visual tasks**.  
 * **R.02:** The implementations will be developed and tested running on a **laptop**.  
 * **R.03:** If sufficiently robust, the implementations will be ported to run on a **mobile device**.  
 * **R.04:** The mobile implementation will include a **user interface** to convey information to the visually impaired user.  
 
 ## 3.3 Optional Requirements
-
 * **OR.01:** Visual tasks to be solved may include environmental **text recognition**, to assist reading signage.  
 * **OR.02:** Visual tasks to be solved may include robust **number recognition**, to assist reading room numbers or floor numbers in an elevator.  
 * **OR.03:** Visual tasks to be solved may include detection of **power point sockets** in a room.  

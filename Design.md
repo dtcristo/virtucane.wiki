@@ -1,5 +1,7 @@
 # Design Specification
+
 This page will contain the primary design specification for the project: **Assistive technology for the visually impaired**. If aspects of the design change, so will this document.
+
 <!--
 # 1. Document Control
 <table>
@@ -17,4 +19,4 @@ This page will contain the primary design specification for the project: **Assis
 </tr>
 
 </table>
-Refer to the [Wiki History](https://github.com/dtcristo/virtucane/wiki/_history "Wiki history") for more details.-->
+Refer to the [Page History](https://github.com/dtcristo/virtucane/wiki/Design/_history) for more details.-->
