@@ -4,3 +4,4 @@
 * [Code Repository](https://github.com/dtcristo/virtucane)
 * [Weekly Journal](https://github.com/dtcristo/virtucane/wiki/Journal)
 * [Requirements Analysis](https://github.com/dtcristo/virtucane/wiki/Requirements)
+* [Design Specification](https://github.com/dtcristo/virtucane/wiki/Design)
