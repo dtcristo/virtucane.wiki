@@ -1,5 +1,5 @@
 # Design Specification
-This page <!--is-->will contain the primary design specification for the project: **Assistive technology for the visually impaired**. If aspects of the design change, so will this document.
+This page will contain the primary design specification for the project: **Assistive technology for the visually impaired**. If aspects of the design change, so will this document.
 <!--
 # 1. Document Control
 <table>
