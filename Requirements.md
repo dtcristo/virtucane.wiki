@@ -1,7 +1,7 @@
 # Requirements Analysis
 This page is the primary documentation for the requirements of the project: **Assistive technology for the visually impaired**. If the requirements change, so will this document.
 
-# 1.0 Document Control
+# 1. Document Control
 <table>
 <tr>
 <th>Version</th>
@@ -30,16 +30,14 @@ This page is the primary documentation for the requirements of the project: **As
 </table>
 Refer to the [Wiki History](https://github.com/dtcristo/virtucane/wiki/_history "Wiki history") for more details.
 
-# 2.0 Types of Requirements
+# 2. Types of Requirements
 There are three different types of requirements considered for this project:
 
 * **Assumptions:** are listed in the form "AS.xx". These are assumptions made to facilitate the achievement of the requirements.  
 * **Requirements:** are listed in the form of "R.xx". These refer to the essential requirements necessary to fulfill the project expectations. These must be achieved.  
 * **Optional Requirements:** are listed in the form "OR.xx". These refer to additional requirements that would be nice to have, but are not essential.  
 
-<!--* **Exclusions:** are listed in the form of "EX.xx". These refer to requirements that will not be developed or considered.-->
-
-# 3.0 Project Requirements
+# 3. Project Requirements
 
 ## 3.1 Assumptions
 
@@ -67,18 +65,3 @@ There are three different types of requirements considered for this project:
 * **OR.05:** The smartphone user interface may include **text to speech** technology to communicate information.  
 * **OR.06:** The smartphone user interface may include **haptic feedback** in the form of vibrations.  
 * **OR.07:** The smartphone user interface may include **binaural audio** feedback. This would mean audio would be directional.  
-
-<!--
-## 3.4 Exclusions
-
-* **EX.01:**
-
-# 4.0 Use Case Scenarios
-Some use case scenarios have been identified:
-
-# 4.0 Measurable goals
-
-## 4.1 Regulatory Requirements
-## 4.2 Safety Requirements
-## 4.3 Security and Privacy Requirements
-## 4.4 Environmental Requirements-->
