@@ -56,3 +56,6 @@ Here is a journal of progress through the project. It includes a short summary o
 * Started compiling images for a power point dataset. Setup a tripod and camera in the lab infront of a power point. Collected a series of photos at various distances, angles and orientations. These will be used to measure the limitations of the detection system. I will be able to find the maximum distance, angle etc that is able to be detected.
 * Still need to take more photos, of power points "in the wild". Ie. not in laboritory conditions. For these test cases I will not measure the distance from the plug. These will be used for creating statistics on match performace. The paper "Performance Evaluation of Object Detection and Tracking Systems" contains a series of generic object detection metrics. These include things like detection rate, specificity, accuracy.
 * I created a small application to tag images. This application takes a directory of .jpg images and displays them on the screen one at a time. I click the corners of the power point region to create a bounding box around the positive region. I then press spacebar to save these two points into a .txt file with the same filename as the image. This metadata can then be read back later giving us a "ground truth".
+
+## Week 11, 18/5/12
+* 
