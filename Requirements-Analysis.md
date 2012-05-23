@@ -2,7 +2,7 @@
 
 This page is the primary documentation for the requirements of the project: **Assistive technology for the visually impaired**. If the requirements change, so will this document.
 
-# 1. Document Control
+# 1. Document control
 <table>
 <tr>
 <th>Version</th>
@@ -20,7 +20,7 @@ This page is the primary documentation for the requirements of the project: **As
 <td>v1.1</td>
 <td>29-4-2012</td>
 <td>David Cristofaro</td>
-<td>Add Optional Requirements</td>
+<td>Add Optional requirements</td>
 </tr>
 <tr>
 <td>v1.2</td>
@@ -31,14 +31,14 @@ This page is the primary documentation for the requirements of the project: **As
 </table>
 Refer to the [Page History](https://github.com/dtcristo/virtucane/wiki/Requirements/_history) for more details.
 
-# 2. Types of Requirements
+# 2. Types of requirements
 There are three different types of requirements considered for this project:
 
 * **Assumptions:** are listed in the form "AS.xx". These are assumptions made to facilitate the achievement of the requirements.  
 * **Requirements:** are listed in the form of "R.xx". These refer to the essential requirements necessary to fulfill the project expectations. These must be achieved.  
 * **Optional Requirements:** are listed in the form "OR.xx". These refer to additional requirements that would be nice to have, but are not essential.  
 
-# 3. Project Requirements
+# 3. Project requirements
 
 ## 3.1 Assumptions
 * **AS.01:** "Assistive" implies that the finished product can assist or help with common visual tasks.  
@@ -55,7 +55,7 @@ There are three different types of requirements considered for this project:
 * **R.03:** If sufficiently robust, the implementations will be ported to run on a **mobile device**.  
 * **R.04:** The mobile implementation will include a **user interface** to convey information to the visually impaired user.  
 
-## 3.3 Optional Requirements
+## 3.3 Optional requirements
 * **OR.01:** Visual tasks to be solved may include environmental **text recognition**, to assist reading signage.  
 * **OR.02:** Visual tasks to be solved may include robust **number recognition**, to assist reading room numbers or floor numbers in an elevator.  
 * **OR.03:** Visual tasks to be solved may include detection of **power point sockets** in a room.  
