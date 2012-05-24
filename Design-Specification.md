@@ -22,6 +22,7 @@ This page will contain the primary design specification for the project: **Assis
 <td>David Cristofaro</td>
 <td>Include Hardware specifications</td>
 </tr>
+<tr>
 <td>v1.2</td>
 <td>24-5-2012</td>
 <td>David Cristofaro</td>
@@ -105,6 +106,8 @@ The chosen camera is the Gumstix [Caspa VL](https://www.gumstix.com/store/produc
 **Figure 4.6: Gumstix Pinto-TH prototyping board**
 
 To connect the Gumstix to the vibration motors, a prototyping board is required. The Overo series Gumstix connects to the prototyping board and gives access to IO pins. Here, the vibration motors will be soldered.
+
+Another option is to use the [RoboVero](https://www.gumstix.com/store/product_info.php?products_id=262) board. This is similar to the Pinto-TH as it allows connections to IO pins. It also includes a gyroscope, accelerometer and magnetometer, providing extra functionality useful in other applications. This board is about four times larger than the Pinto-TH and may not be small enough to fit within the handheld device.
 
 ## 4.4 Sparkfun vibration motors
 
