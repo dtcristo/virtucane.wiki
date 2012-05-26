@@ -60,3 +60,8 @@ Here is a journal of progress through the project. It includes a short summary o
 ## Week 11, 18/5/12
 * Finished collecting images for my power point dataset. The remaining images are power points around my hose. They are not taken from measured distances. They are at positions a user will likely be in when using a system like this. Distance approx. 1-1.5m away from the plug.
 * Tested template matching using the metrics described in the paper from last week. Using three templates at 25, 17 and 12 pixels each, a detection rate of 0.87 was achieved and a false alarm rate (FAR) of 0.26. This detection rate is good, but the FAR could be better. Also, with these settings, the system runs at 30fps, which is great.
+
+## Week 12, 25/5/12
+* Developed a [Design Specification](https://github.com/dtcristo/virtucane/wiki/Design-Specification) for the project.
+* Continued to produce results for the presentation.
+* Started to create slides for the presentation.
