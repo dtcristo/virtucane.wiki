@@ -98,3 +98,9 @@ Working on getting the Caspa camera working with the Gumstix. This may require r
 	* [A ​2D Vibration Array as an Assistive Device for Visually Impaired](http://cl.ly/0S11010P3q3i)
 	* [Silicon nanomembranes for fingertip electronics](Silicon nanomembranes for fingertip electronics)
 	* Interaction Design Foundation's chapter on [Wearable Computing](http://www.interaction-design.org/encyclopedia/wearable_computing.html)
+	
+### Week 4, 17/8/12
+* Crudely mounted the vibration motors to a glove and experimented with various positions to provide maximum tactile feeling.
+* Designed and tested a simple circuit to connect the GPIO of the Gumstix to the vibration motors. The circuit is designed around the BSP297 MOSFET.
+* Installed OpenCV on the Linaro build for the Gumstix. Managed to get it compiled and running. The only issue I have now is that both the CaspaVL camera and a USB webcam will not work with OpenCV. I need to experiment with driver modules or potentially use a different build of Linux to get this working.
+* Continued research for journal club presentation. Found the [EyeRing](http://fluid.media.mit.edu/people/suranga/current/eyering.html), a project by MIT Media Lab that is quite similar to mine.
