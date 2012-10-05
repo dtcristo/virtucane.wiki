@@ -100,7 +100,28 @@ Working on getting the Caspa camera working with the Gumstix. This may require r
 	* Interaction Design Foundation's chapter on [Wearable Computing](http://www.interaction-design.org/encyclopedia/wearable_computing.html)
 	
 ### Week 4, 17/8/12
-* Crudely mounted the vibration motors to a glove and experimented with various positions to provide maximum tactile feeling.
+* Crudely mountunted the vibration motors to a glove and experimented with various positions to provide maximum tactile feeling.
 * Designed and tested a simple circuit to connect the GPIO of the Gumstix to the vibration motors. The circuit is designed around the BSP297 MOSFET.
 * Installed OpenCV on the Linaro build for the Gumstix. Managed to get it compiled and running. The only issue I have now is that both the CaspaVL camera and a USB webcam will not work with OpenCV. I need to experiment with driver modules or potentially use a different build of Linux to get this working.
 * Continued research for journal club presentation. Found the [EyeRing](http://fluid.media.mit.edu/people/suranga/current/eyering.html), a project by MIT Media Lab that is quite similar to mine.
+
+### Week 5, 24/8/12
+* Continued the literature review, research will use these references in both presentation this week and the final report.
+* Completed slides for the journal club presentation.
+
+### Week 6, 31/8/12
+* Achieved operation of a USB webcam on the Gumstix. This involved recompiling the Linux kernel with the V4L2 driver enabled.
+* The CaspaVL camera still doesn't work.
+
+### Week 7, 7/9/12
+* Testing OpenCV code previously written running on the Gumstix. It is quite slow. Need to improve performance.
+
+### Week 8, 14/9/12
+* Soldered legs onto the BSP297 MOSFETs.
+* Created the interface circuit between the Gumstix GPIO and the vibration motors.
+* Compiled libCVD and have it running on the Gumstix.
+* Testing various GPIO pins on the Gumstix. Can only get six (6) of them to work.
+
+### Week 9, 21/9/12
+* Managed to get all 9 of the required GPIO pins working.
+* Wrote a simple OpenCV program to detect a blue "blob" and send a signal to the appropriate vibration motor to actuate.
